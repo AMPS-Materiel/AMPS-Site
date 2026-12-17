@@ -26,6 +26,11 @@
 .gallery-recherche article>div>p:not(.eyebrow){margin-top:.45rem}
 .gallery-recherche .photo-credit{font-size:.77rem;line-height:1.45}
 .gallery-recherche .photo-credit a{display:inline;min-height:0;font-weight:600}
+.vitrine-groupe+.vitrine-groupe{margin-top:2rem}
+.vitrine-groupe>h3{margin:0 0 .85rem;font-size:1.28rem}
+.gallery .vente-card h4{font-size:1.1rem;line-height:1.25;color:var(--ink);margin:0 0 .32rem}
+.gallery .vente-card .vente-prix{margin-top:.35rem;font-size:.88rem}
+.gallery .vente-card img{width:100%;display:block}
 </style>
 <script src="site.js" defer></script>
 </head>
@@ -81,23 +86,53 @@
   </section>
 
   <section id="machines" class="wrap block">
-    <div class="section-top"><div><p class="eyebrow">Machines d’occasion</p><h2>Nos machines en photos</h2></div><p>Vous recherchez un modèle précis ? Contactez-nous pour vérifier sa disponibilité.</p></div>
-    <div class="gallery">
-      <article class="photo-sold"><span class="sold-badge">Vendu</span><img src="assets/integrx400y.webp" alt="Tour CNC Mazak Integrex 400Y" loading="lazy"><div><p class="eyebrow">Tour CNC</p><h3>Mazak Integrex 400Y</h3><a href="#contact" data-model="Mazak Integrex 400Y">Vérifier la disponibilité</a></div></article>
-      <article><img src="assets/ex910.webp" alt="Tour CNC Takisawa EX-910" loading="lazy"><div><p class="eyebrow">Tour CNC</p><h3>Takisawa EX-910</h3><a href="#contact" data-model="Takisawa EX-910">Vérifier la disponibilité</a></div></article>
-      <article><img src="assets/citizen.webp" alt="Tour CNC Citizen M32V" loading="lazy"><div><p class="eyebrow">Tour CNC</p><h3>Citizen M32V</h3><a href="#contact" data-model="Citizen M32V">Vérifier la disponibilité</a></div></article>
-      <article class="photo-sold"><span class="sold-badge">Vendu</span><img src="assets/mtv.webp" alt="Centre d’usinage Mazak MTV 655/80N" loading="lazy"><div><p class="eyebrow">Centre d’usinage</p><h3>Mazak MTV 655/80N</h3><a href="#contact" data-model="Mazak MTV 655/80N">Vérifier la disponibilité</a></div></article>
-    </div>
-    <details class="archive"><summary>Voir les machines déjà vendues</summary>
-      <div class="gallery sold">
-        <article><img src="assets/amada.webp" alt="AMADA HFE 100-3" loading="lazy"><div><p class="eyebrow">Vendue · Presse plieuse</p><h3>AMADA HFE 100-3</h3><p>2001 · 3 000 mm · 100 t</p></div></article>
-        <article><img src="assets/hurco.webp" alt="Hurco VM10" loading="lazy"><div><p class="eyebrow">Vendu · Centre d’usinage</p><h3>Hurco VM10</h3><p>2011 · 8 000 tr/min</p></div></article>
-        <article><img src="assets/haas.webp" alt="HAAS VF-9" loading="lazy"><div><p class="eyebrow">Vendu · Centre d’usinage</p><h3>HAAS VF-9</h3><p>2006 · 8 100 tr/min</p></div></article>
-        <article><img src="assets/charmille330.webp" alt="Charmilles Robofil 330" loading="lazy"><div><p class="eyebrow">Vendue · Électroérosion</p><h3>Charmilles Robofil 330</h3><p>Année 2000</p></div></article>
-        <article><img src="assets/charmille240.webp" alt="Charmilles Robofil 240" loading="lazy"><div><p class="eyebrow">Vendue · Électroérosion</p><h3>Charmilles Robofil 240</h3><p>Année 2001</p></div></article>
-        <article><img src="assets/fh.webp" alt="Mazak FH 880" loading="lazy"><div><p class="eyebrow">Vendu · Centre d’usinage</p><h3>Mazak FH 880</h3></div></article>
+    <div class="section-top"><div><p class="eyebrow">Matériel d’occasion en vente</p><h2>Nos machines en photos</h2></div><p>Pour connaître le prix, les caractéristiques et la disponibilité d’un équipement, contactez directement AMPS.</p></div>
+    <div class="vitrine-groupe" aria-labelledby="titre-vente-energie">
+      <h3 id="titre-vente-energie">Énergie, groupes froid et manutention</h3>
+      <div class="gallery">
+        <article class="vente-card"><img src="assets/vente-16.webp" alt="Groupe électrogène SDMO" loading="lazy" decoding="async"><div><p class="eyebrow">Énergie</p><h4>Groupe électrogène SDMO</h4><p>Modèle et puissance sur demande.</p><p class="vente-prix">Prix sur demande</p><a href="mailto:amps.materiel@gmail.com?subject=Achat%20%3A%20Groupe%20%C3%A9lectrog%C3%A8ne%20SDMO" aria-label="Demander le prix : Groupe électrogène SDMO">Demander le prix</a></div></article>
+        <article class="vente-card"><img src="assets/vente-15.webp" alt="France Transfo 400 kVA" loading="lazy" decoding="async"><div><p class="eyebrow">Transformateur triphasé</p><h4>France Transfo 400 kVA</h4><p>Plaque : 1992 · 15/20 kV → 410 V · 50 Hz.</p><p class="vente-prix">Prix sur demande</p><a href="mailto:amps.materiel@gmail.com?subject=Achat%20%3A%20France%20Transfo%20400%20kVA" aria-label="Demander le prix : France Transfo 400 kVA">Demander le prix</a></div></article>
+        <article class="vente-card"><img src="assets/vente-17.webp" alt="Chariot élévateur latéral" loading="lazy" decoding="async"><div><p class="eyebrow">Manutention</p><h4>Chariot élévateur latéral</h4><p>Modèle et capacité sur demande.</p><p class="vente-prix">Prix sur demande</p><a href="mailto:amps.materiel@gmail.com?subject=Achat%20%3A%20Chariot%20%C3%A9l%C3%A9vateur%20lat%C3%A9ral" aria-label="Demander le prix : Chariot élévateur latéral">Demander le prix</a></div></article>
+        <article class="vente-card"><img src="assets/vente-18.webp" alt="Groupe froid Trane (intérieur)" loading="lazy" decoding="async"><div><p class="eyebrow">Froid industriel</p><h4>Groupe froid Trane (intérieur)</h4><p>Modèle et puissance sur demande.</p><p class="vente-prix">Prix sur demande</p><a href="mailto:amps.materiel@gmail.com?subject=Achat%20%3A%20Groupe%20froid%20Trane%20(int%C3%A9rieur)" aria-label="Demander le prix : Groupe froid Trane (intérieur)">Demander le prix</a></div></article>
+        <article class="vente-card"><img src="assets/vente-19.webp" alt="Groupe froid Trane (extérieur)" loading="lazy" decoding="async"><div><p class="eyebrow">Froid industriel</p><h4>Groupe froid Trane (extérieur)</h4><p>Modèle et puissance sur demande.</p><p class="vente-prix">Prix sur demande</p><a href="mailto:amps.materiel@gmail.com?subject=Achat%20%3A%20Groupe%20froid%20Trane%20(ext%C3%A9rieur)" aria-label="Demander le prix : Groupe froid Trane (extérieur)">Demander le prix</a></div></article>
+        <article class="vente-card"><img src="assets/vente-20.webp" alt="Carrier AquaSnap" loading="lazy" decoding="async"><div><p class="eyebrow">Groupe froid</p><h4>Carrier AquaSnap</h4><p>Modèle et puissance sur demande.</p><p class="vente-prix">Prix sur demande</p><a href="mailto:amps.materiel@gmail.com?subject=Achat%20%3A%20Carrier%20AquaSnap" aria-label="Demander le prix : Carrier AquaSnap">Demander le prix</a></div></article>
       </div>
-    </details>
+    </div>
+    <div class="vitrine-groupe" aria-labelledby="titre-vente-outils">
+      <h3 id="titre-vente-outils">Machines-outils</h3>
+      <div class="gallery">
+        <article class="vente-card"><img src="assets/vente-1.webp" alt="Mori Seiki SL-15" loading="lazy" decoding="async"><div><p class="eyebrow">Tour CNC</p><h4>Mori Seiki SL-15</h4><p>Année 1994.</p><p class="vente-prix">Prix sur demande</p><a href="mailto:amps.materiel@gmail.com?subject=Achat%20%3A%20Mori%20Seiki%20SL-15" aria-label="Demander le prix : Mori Seiki SL-15">Demander le prix</a></div></article>
+        <article class="vente-card"><img src="assets/vente-2.webp" alt="Fraiseuse Dufour" loading="lazy" decoding="async"><div><p class="eyebrow">Fraiseuse conventionnelle</p><h4>Fraiseuse Dufour</h4><p>Afficheur numérique visible sur la photo.</p><p class="vente-prix">Prix sur demande</p><a href="mailto:amps.materiel@gmail.com?subject=Achat%20%3A%20Fraiseuse%20Dufour" aria-label="Demander le prix : Fraiseuse Dufour">Demander le prix</a></div></article>
+        <article class="vente-card"><img src="assets/vente-3.webp" alt="Centre d’usinage Mori Seiki" loading="lazy" decoding="async"><div><p class="eyebrow">Centre d’usinage CNC</p><h4>Centre d’usinage Mori Seiki</h4><p>Référence exacte sur demande.</p><p class="vente-prix">Prix sur demande</p><a href="mailto:amps.materiel@gmail.com?subject=Achat%20%3A%20Centre%20d%E2%80%99usinage%20Mori%20Seiki" aria-label="Demander le prix : Centre d’usinage Mori Seiki">Demander le prix</a></div></article>
+        <article class="vente-card"><img src="assets/vente-4.webp" alt="Leadwell V-40" loading="lazy" decoding="async"><div><p class="eyebrow">Centre d’usinage CNC</p><h4>Leadwell V-40</h4><p class="vente-prix">Prix sur demande</p><a href="mailto:amps.materiel@gmail.com?subject=Achat%20%3A%20Leadwell%20V-40" aria-label="Demander le prix : Leadwell V-40">Demander le prix</a></div></article>
+        <article class="vente-card"><img src="assets/vente-5.webp" alt="Mazak Quick Turn 20" loading="lazy" decoding="async"><div><p class="eyebrow">Tour CNC</p><h4>Mazak Quick Turn 20</h4><p class="vente-prix">Prix sur demande</p><a href="mailto:amps.materiel@gmail.com?subject=Achat%20%3A%20Mazak%20Quick%20Turn%2020" aria-label="Demander le prix : Mazak Quick Turn 20">Demander le prix</a></div></article>
+        <article class="vente-card"><img src="assets/vente-6.webp" alt="Mazak Integrex 35" loading="lazy" decoding="async"><div><p class="eyebrow">Centre de tournage-fraisage CNC</p><h4>Mazak Integrex 35</h4><p class="vente-prix">Prix sur demande</p><a href="mailto:amps.materiel@gmail.com?subject=Achat%20%3A%20Mazak%20Integrex%2035" aria-label="Demander le prix : Mazak Integrex 35">Demander le prix</a></div></article>
+        <article class="vente-card"><img src="assets/vente-7.webp" alt="Tour CNC Doosan" loading="lazy" decoding="async"><div><p class="eyebrow">Tour CNC</p><h4>Tour CNC Doosan</h4><p>Référence exacte sur demande.</p><p class="vente-prix">Prix sur demande</p><a href="mailto:amps.materiel@gmail.com?subject=Achat%20%3A%20Tour%20CNC%20Doosan" aria-label="Demander le prix : Tour CNC Doosan">Demander le prix</a></div></article>
+        <article class="vente-card"><img src="assets/vente-8.webp" alt="Gildemeister" loading="lazy" decoding="async"><div><p class="eyebrow">Tour CNC</p><h4>Gildemeister</h4><p>Référence exacte sur demande.</p><p class="vente-prix">Prix sur demande</p><a href="mailto:amps.materiel@gmail.com?subject=Achat%20%3A%20Gildemeister" aria-label="Demander le prix : Gildemeister">Demander le prix</a></div></article>
+        <article class="vente-card"><img src="assets/vente-9.webp" alt="Centre d’usinage Feeler" loading="lazy" decoding="async"><div><p class="eyebrow">Centre d’usinage CNC</p><h4>Centre d’usinage Feeler</h4><p>Référence exacte sur demande.</p><p class="vente-prix">Prix sur demande</p><a href="mailto:amps.materiel@gmail.com?subject=Achat%20%3A%20Centre%20d%E2%80%99usinage%20Feeler" aria-label="Demander le prix : Centre d’usinage Feeler">Demander le prix</a></div></article>
+        <article class="vente-card"><img src="assets/vente-10.webp" alt="Mori Seiki série SL" loading="lazy" decoding="async"><div><p class="eyebrow">Tour CNC</p><h4>Mori Seiki série SL</h4><p>Référence exacte sur demande.</p><p class="vente-prix">Prix sur demande</p><a href="mailto:amps.materiel@gmail.com?subject=Achat%20%3A%20Mori%20Seiki%20s%C3%A9rie%20SL" aria-label="Demander le prix : Mori Seiki série SL">Demander le prix</a></div></article>
+        <article class="vente-card"><img src="assets/vente-11.webp" alt="Mori Seiki CL-200" loading="lazy" decoding="async"><div><p class="eyebrow">Tour CNC</p><h4>Mori Seiki CL-200</h4><p class="vente-prix">Prix sur demande</p><a href="mailto:amps.materiel@gmail.com?subject=Achat%20%3A%20Mori%20Seiki%20CL-200" aria-label="Demander le prix : Mori Seiki CL-200">Demander le prix</a></div></article>
+        <article class="vente-card"><img src="assets/vente-12.webp" alt="Tour CNC Haas" loading="lazy" decoding="async"><div><p class="eyebrow">Tour CNC</p><h4>Tour CNC Haas</h4><p>Référence exacte sur demande.</p><p class="vente-prix">Prix sur demande</p><a href="mailto:amps.materiel@gmail.com?subject=Achat%20%3A%20Tour%20CNC%20Haas" aria-label="Demander le prix : Tour CNC Haas">Demander le prix</a></div></article>
+        <article class="vente-card"><img src="assets/vente-13.webp" alt="Tour vertical Berthiez" loading="lazy" decoding="async"><div><p class="eyebrow">Tour vertical</p><h4>Tour vertical Berthiez</h4><p>Référence exacte sur demande.</p><p class="vente-prix">Prix sur demande</p><a href="mailto:amps.materiel@gmail.com?subject=Achat%20%3A%20Tour%20vertical%20Berthiez" aria-label="Demander le prix : Tour vertical Berthiez">Demander le prix</a></div></article>
+        <article class="vente-card"><img src="assets/vente-14.webp" alt="Ernault Somua Cholet 550" loading="lazy" decoding="async"><div><p class="eyebrow">Tour conventionnel</p><h4>Ernault Somua Cholet 550</h4><p class="vente-prix">Prix sur demande</p><a href="mailto:amps.materiel@gmail.com?subject=Achat%20%3A%20Ernault%20Somua%20Cholet%20550" aria-label="Demander le prix : Ernault Somua Cholet 550">Demander le prix</a></div></article>
+        <article><img src="assets/ex910.webp" alt="Tour CNC Takisawa EX-910" loading="lazy"><div><p class="eyebrow">Tour CNC</p><h3>Takisawa EX-910</h3><a href="#contact" data-model="Takisawa EX-910">Vérifier la disponibilité</a></div></article>
+        <article><img src="assets/citizen.webp" alt="Tour CNC Citizen M32V" loading="lazy"><div><p class="eyebrow">Tour CNC</p><h3>Citizen M32V</h3><a href="#contact" data-model="Citizen M32V">Vérifier la disponibilité</a></div></article>
+      </div>
+    </div>
+    <div class="vitrine-groupe" aria-labelledby="titre-vendues">
+      <h3 id="titre-vendues">Machines déjà vendues</h3>
+      <div class="gallery sold">
+        <article class="photo-sold"><span class="sold-badge">Vendu</span><img src="assets/integrx400y.webp" alt="Tour CNC Mazak Integrex 400Y" loading="lazy"><div><p class="eyebrow">Tour CNC</p><h3>Mazak Integrex 400Y</h3><a href="#contact" data-model="Mazak Integrex 400Y">Vérifier la disponibilité</a></div></article>
+        <article class="photo-sold"><span class="sold-badge">Vendu</span><img src="assets/mtv.webp" alt="Centre d’usinage Mazak MTV 655/80N" loading="lazy"><div><p class="eyebrow">Centre d’usinage</p><h3>Mazak MTV 655/80N</h3><a href="#contact" data-model="Mazak MTV 655/80N">Vérifier la disponibilité</a></div></article>
+
+        <article class="photo-sold"><span class="sold-badge">Vendu</span><img src="assets/amada.webp" alt="AMADA HFE 100-3" loading="lazy"><div><p class="eyebrow">Vendue · Presse plieuse</p><h3>AMADA HFE 100-3</h3><p>2001 · 3 000 mm · 100 t</p></div></article>
+        <article class="photo-sold"><span class="sold-badge">Vendu</span><img src="assets/hurco.webp" alt="Hurco VM10" loading="lazy"><div><p class="eyebrow">Vendu · Centre d’usinage</p><h3>Hurco VM10</h3><p>2011 · 8 000 tr/min</p></div></article>
+        <article class="photo-sold"><span class="sold-badge">Vendu</span><img src="assets/haas.webp" alt="HAAS VF-9" loading="lazy"><div><p class="eyebrow">Vendu · Centre d’usinage</p><h3>HAAS VF-9</h3><p>2006 · 8 100 tr/min</p></div></article>
+        <article class="photo-sold"><span class="sold-badge">Vendu</span><img src="assets/charmille330.webp" alt="Charmilles Robofil 330" loading="lazy"><div><p class="eyebrow">Vendue · Électroérosion</p><h3>Charmilles Robofil 330</h3><p>Année 2000</p></div></article>
+        <article class="photo-sold"><span class="sold-badge">Vendu</span><img src="assets/charmille240.webp" alt="Charmilles Robofil 240" loading="lazy"><div><p class="eyebrow">Vendue · Électroérosion</p><h3>Charmilles Robofil 240</h3><p>Année 2001</p></div></article>
+        <article class="photo-sold"><span class="sold-badge">Vendu</span><img src="assets/fh.webp" alt="Mazak FH 880" loading="lazy"><div><p class="eyebrow">Vendu · Centre d’usinage</p><h3>Mazak FH 880</h3></div></article>
+      </div>
+    </div>
   </section>
 
   <section id="materiels-recherches" class="wrap block" aria-labelledby="titre-materiels-recherches">
