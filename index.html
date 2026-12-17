@@ -31,8 +31,50 @@
 .gallery .vente-card h4{font-size:1.1rem;line-height:1.25;color:var(--ink);margin:0 0 .32rem}
 .gallery .vente-card .vente-prix{margin-top:.35rem;font-size:.88rem}
 .gallery .vente-card img{width:100%;display:block}
+.hero-motion{isolation:isolate}
+.hero-motion .hero-grid{display:flex;align-items:center;min-height:510px;position:relative;z-index:1}
+.hero-motion .hero-copy{max-width:640px;padding:74px 0 98px}
+.hero-motion-media{position:absolute;inset:0;pointer-events:none;background:#0b1c2e}
+.hero-motion-media img,.hero-motion-media video{position:absolute;inset:0 0 0 auto;width:67%;height:100%;object-fit:cover;object-position:58% 47%}
+.hero-motion-media video{opacity:0;object-position:58% 45%}
+.hero-motion.is-ready .hero-motion-media video{opacity:1}
+.hero-motion-media::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0b1c2e 0%,#0b1c2ef0 30%,#0b1c2ed9 46%,#0b1c2e55 70%,#0b1c2e12 100%),linear-gradient(0deg,#081521d9,transparent 28%)}
+.hero-motion-bar{position:absolute;z-index:3;inset:auto 0 16px;display:flex;justify-content:flex-end;align-items:center;gap:.65rem;flex-wrap:wrap}
+.hero-motion-caption{font-size:.76rem;color:#f1f5f9;background:#071522e8;padding:.35rem .62rem;border-radius:.35rem;line-height:1.35}
+.caption-video,.hero-motion.is-ready .caption-still{display:none}
+.hero-motion.is-ready .caption-video{display:inline}
+.hero-motion-toggle{display:inline-flex;align-items:center;min-height:44px;background:#071522;color:white;border:1px solid #aebccd;border-radius:.4rem;padding:0 .72rem;font:inherit;font-size:.81rem;font-weight:720;cursor:pointer}
+.hero-motion-toggle[hidden]{display:none}
+.contact-actions{display:flex;flex-wrap:wrap;gap:.55rem}
+.contact-actions .contact-photo{color:#0a3f6b;background:#eef5fc;border:1px solid #91aac1}
+.contact-actions .contact-photo:hover{background:#dcebf9}
+@media(max-width:720px){
+  .hero-motion .hero-grid{min-height:490px}
+  .hero-motion .hero-copy{padding:42px 0 126px;max-width:100%}
+  .hero-motion-media img,.hero-motion-media video{width:100%;object-position:center 45%}
+  .hero-motion-media::after{background:linear-gradient(90deg,#0b1c2eec 0%,#0b1c2ed6 44%,#0b1c2e7a 100%),linear-gradient(0deg,#081521ec,transparent 35%)}
+  .hero-motion-bar{justify-content:flex-start;bottom:15px;gap:.45rem}
+}
 </style>
 <script src="site.js" defer></script>
+<script>
+document.addEventListener('DOMContentLoaded',()=>{
+  const video=document.getElementById('video-usinage');
+  const toggle=document.getElementById('commande-video-usinage');
+  const hero=video.closest('.hero-motion');
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+  const sync=()=>{toggle.textContent=video.paused?'Lire la vidéo':'Mettre en pause';};
+  const play=()=>video.play().catch(sync);
+  video.muted=true;
+  toggle.hidden=false;
+  video.addEventListener('playing',()=>{hero.classList.add('is-ready');sync();});
+  video.addEventListener('pause',sync);
+  video.addEventListener('error',()=>{hero.classList.remove('is-ready');toggle.hidden=true;},true);
+  toggle.addEventListener('click',()=>{if(video.paused)play();else video.pause();});
+  reduce.addEventListener?.('change',()=>{if(reduce.matches)video.pause();});
+  if(!reduce.matches&&!navigator.connection?.saveData)play();
+});
+</script>
 </head>
 <body>
 <a class="skip" href="#home">Aller au contenu</a>
@@ -44,7 +86,17 @@
   </div>
 </header>
 <main id="home">
-  <section class="hero" aria-labelledby="titre">
+  <section class="hero hero-motion" aria-labelledby="titre">
+    <div class="hero-motion-media" aria-hidden="true">
+      <img src="assets/hurco.webp" alt="" fetchpriority="high">
+      <video id="video-usinage" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1">
+        <source src="assets/mazak-en-usinage.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="wrap hero-motion-bar">
+      <p class="hero-motion-caption"><span class="caption-still">Hurco VM10 · Machine déjà vendue</span><span class="caption-video">Mazak MTV 655/80N en usinage · Machine déjà vendue</span></p>
+      <button id="commande-video-usinage" class="hero-motion-toggle" type="button" aria-controls="video-usinage" hidden>Lire la vidéo</button>
+    </div>
     <div class="wrap hero-grid">
       <div class="hero-copy">
         <p class="eyebrow">Rachat industriel · France entière</p>
@@ -52,7 +104,7 @@
         <p>Vous avez une machine qui ne sert plus ? AMPS la rachète en l’état, organise son enlèvement et privilégie le réemploi quand c’est possible. Nous intervenons partout en France.</p>
         <div class="actions"><a class="btn primary" href="#contact">Proposer une machine</a><a class="btn ghost" href="mailto:amps.materiel@gmail.com?subject=Proposition%20de%20mat%C3%A9riel%20industriel&amp;body=Bonjour%20AMPS%2C%0D%0A%0D%0AJe%20souhaite%20vous%20proposer%20un%20mat%C3%A9riel.%0D%0A%0D%0AMarque%20%3A%20%0D%0AMod%C3%A8le%20%3A%20%0D%0A%C3%89tat%20%3A%20%0D%0ACommune%20%3A%20%0D%0A%0D%0APensez%20%C3%A0%20joindre%20une%20photo%20d%E2%80%99ensemble%20et%2C%20si%20possible%2C%20une%20photo%20de%20la%20plaque%20signal%C3%A9tique.">Envoyer mes photos</a><a class="btn ghost" href="tel:+33681610032">06 81 61 00 32</a></div>
       </div>
-      <figure class="hero-image"><img src="assets/hurco.webp" alt="Centre d’usinage Hurco VM10 en atelier, porte ouverte" fetchpriority="high"><figcaption>Centre d’usinage Hurco VM10 <span>Exemple de machine vendue</span></figcaption></figure>
+      
     </div>
   </section>
   <div class="proof">
@@ -157,8 +209,8 @@
         <div class="form-row"><label>Téléphone <span>(facultatif)</span><input name="telephone" type="tel" autocomplete="tel"></label><label>Commune <span>(facultatif)</span><input name="commune" autocomplete="address-level2"></label></div>
         <label>Matériel <select name="categorie" id="categorie"><option value="">Choisir une catégorie</option><option>Machines-outils</option><option>Énergie et utilités</option><option>Levage et travaux publics</option><option>Autre matériel</option><option>Recherche de machine</option></select></label>
         <label>Votre message <textarea id="message" name="message" rows="4" placeholder="Marque, modèle, état du matériel…" required></textarea></label>
-        <button class="btn primary" type="submit">Envoyer ma demande</button>
-        <p class="form-note">Vos coordonnées servent à répondre à votre demande. Le formulaire est transmis via FormSubmit. Pour joindre des photos, utilisez le lien e-mail.</p>
+        <div class="contact-actions"><button class="btn primary" type="submit">Envoyer ma demande</button><a class="btn contact-photo" href="mailto:amps.materiel@gmail.com?subject=Proposition%20de%20mat%C3%A9riel%20industriel&amp;body=Bonjour%20AMPS%2C%0D%0A%0D%0AJe%20souhaite%20vous%20proposer%20un%20mat%C3%A9riel.%0D%0A%0D%0AMarque%20%3A%20%0D%0AMod%C3%A8le%20%3A%20%0D%0A%C3%89tat%20%3A%20%0D%0ACommune%20%3A%20%0D%0A%0D%0APensez%20%C3%A0%20joindre%20une%20photo%20d%E2%80%99ensemble%20et%2C%20si%20possible%2C%20une%20photo%20de%20la%20plaque%20signal%C3%A9tique.">Envoyer mes photos</a></div>
+        <p class="form-note">Vos coordonnées servent à répondre à votre demande. Le formulaire est transmis via FormSubmit. Le bouton « Envoyer mes photos » ouvre votre messagerie pour joindre les fichiers.</p>
       </form>
     </div>
   </section>
